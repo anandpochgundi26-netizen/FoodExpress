@@ -9,6 +9,10 @@ A Computer Networks mini project demonstrating a multithreaded Java TCP client-s
 > [!IMPORTANT]
 > **MySQL database connectivity is mandatory.** Cloning this repository alone is not enough. The server computer must have a running MySQL instance, the `food_ordering` schema, a configured database account and MySQL Connector/J. Follow the installation instructions below before launching the application. Remote clients connect to the Java server, not directly to MySQL.
 
+## Zip file of the project
+> **[Anand_CN_Project.zip](https://github.com/user-attachments/files/35530591/Anand_CN_Project.zip)
+
+
 ## Contents
 
 - [Features](#features)
