@@ -516,4 +516,4 @@ Fork the repository, create a feature branch, test customer/admin and database f
 ## Credits and license
 
 Developed as a Computer Networks mini project. Third-party food images must be used according to their respective licenses. No project license is asserted here; the repository owner should add a `LICENSE` file if they intend to grant reuse rights.
-# FoodExpress
+
